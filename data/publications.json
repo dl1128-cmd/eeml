@@ -34,7 +34,7 @@
     "authors": "D. Gandla, I. Jang, A.K. Kakarla, S.H. Park, J. Choi, D. Lee",
     "venue": "Advanced Energy Materials",
     "volume": "16(38), e71528",
-    "citations": 1,
+    "citations": 2,
     "doi": "10.1002/aenm.71528",
     "link": ""
   },
@@ -255,7 +255,7 @@
     "authors": "A.K. Kakarla, Z. Akhtar, J. Kim, M. Yoon*, D. Lee*, J. Choi*",
     "venue": "Interdisciplinary Materials",
     "volume": "4(6), 812-849",
-    "citations": 52,
+    "citations": 54,
     "doi": "10.1002/idm2.70024",
     "link": ""
   },
@@ -424,7 +424,7 @@
     "authors": "J. Kim, J. Jung, J. Park, S. Lee, H. Lee, D. Lee*, U. Paik*, T. Song*",
     "venue": "Energy Storage Materials",
     "volume": "76, 104108",
-    "citations": 41,
+    "citations": 42,
     "doi": "10.1016/j.ensm.2025.104108",
     "link": ""
   },
@@ -437,7 +437,7 @@
     "authors": "J. Kim, J. Jeong, D. Lee, J. Kim, M. Naito, H. Park*, T. Song*, U. Paik*",
     "venue": "Chemical Engineering Journal",
     "volume": "505, 159328",
-    "citations": 23,
+    "citations": 24,
     "doi": "10.2139/ssrn.5024476",
     "link": ""
   },
@@ -905,7 +905,7 @@
     "authors": "D. Lee, A. Kondo, S. Lee, S. Myeong, S. Sun, I. Hwang, T. Song*, M. Naito*, U. Paik*",
     "venue": "Journal of Power Sources",
     "volume": "457, 228021",
-    "citations": 81,
+    "citations": 82,
     "doi": "10.1016/j.jpowsour.2020.228021",
     "link": ""
   },
@@ -931,7 +931,7 @@
     "authors": "D. Lee, H. Park, A. Goliaszewski, Y. Byeun, T. Song*, U. Paik*",
     "venue": "Industrial & Engineering Chemistry Research",
     "volume": "58(19), 8123-8130",
-    "citations": 68,
+    "citations": 69,
     "doi": "10.1021/acs.iecr.9b00870",
     "link": ""
   },
@@ -983,7 +983,7 @@
     "authors": "H. Park, D. Lee, T. Song*",
     "venue": "Industrial & Engineering Chemistry Research",
     "volume": "57(27), 8895-8901",
-    "citations": 30,
+    "citations": 31,
     "doi": "10.1021/acs.iecr.8b00851",
     "link": ""
   }
