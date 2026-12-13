@@ -20,8 +20,8 @@
     "scholar": "https://scholar.google.com/citations?user=d8lQYgwAAAAJ"
   },
   "metrics": {
-    "citations_total": 2301,
-    "citations_recent5y": 2243,
+    "citations_total": 2315,
+    "citations_recent5y": 2253,
     "h_index": 29,
     "i10_index": 59,
     "as_of": "2026-12"
@@ -54,11 +54,11 @@
     },
     {
       "year": 2020,
-      "n": 38
+      "n": 42
     },
     {
       "year": 2021,
-      "n": 109
+      "n": 105
     },
     {
       "year": 2022,
@@ -66,7 +66,7 @@
     },
     {
       "year": 2023,
-      "n": 233
+      "n": 234
     },
     {
       "year": 2024,
@@ -74,11 +74,11 @@
     },
     {
       "year": 2025,
-      "n": 460
+      "n": 463
     },
     {
       "year": 2026,
-      "n": 904
+      "n": 914
     }
   ],
   "analytics": {
