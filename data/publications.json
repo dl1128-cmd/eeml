@@ -28,10 +28,10 @@
   {
     "id": "p-1794880064008",
     "type": "journal",
-    "top_pick": false,
+    "top_pick": true,
     "year": 2026,
     "title": "Decoding Multiscale Degradation of Layered Cathodes in All-Solid-State Lithium Batteries: An Advanced Diagnostics-Driven Framework",
-    "authors": "D. Gandla, I. Jang, A.K. Kakarla, S.H. Park, J. Choi, D. Lee",
+    "authors": "D. Gandla†, I. Jang†, A.K. Kakarla, S.H. Park†, J. Choi†, D. Lee",
     "venue": "Advanced Energy Materials",
     "volume": "16(38), e71528",
     "citations": 2,
