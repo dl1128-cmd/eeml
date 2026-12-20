@@ -20,8 +20,8 @@
     "scholar": "https://scholar.google.com/citations?user=d8lQYgwAAAAJ"
   },
   "metrics": {
-    "citations_total": 2327,
-    "citations_recent5y": 2269,
+    "citations_total": 2338,
+    "citations_recent5y": 2280,
     "h_index": 29,
     "i10_index": 59,
     "as_of": "2026-12"
@@ -62,7 +62,7 @@
     },
     {
       "year": 2022,
-      "n": 187
+      "n": 188
     },
     {
       "year": 2023,
@@ -78,7 +78,7 @@
     },
     {
       "year": 2026,
-      "n": 944
+      "n": 953
     }
   ],
   "analytics": {
